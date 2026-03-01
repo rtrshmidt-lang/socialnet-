@@ -1,0 +1,123 @@
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 80px 48px;
+  min-height: 60vh;
+}
+
+.about-hero h1 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+  line-height: 1.15;
+}
+
+.about-hero p {
+  color: var(--text2);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent2);
+  margin-bottom: 12px;
+}
+
+.about-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.av-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s;
+}
+
+.av-card:hover { border-color: rgba(124,92,252,0.4); transform: translateX(4px); }
+
+.av-card-accent {
+  background: rgba(124,92,252,0.08);
+  border-color: rgba(124,92,252,0.25);
+}
+
+.av-icon { font-size: 1.6rem; }
+
+.mission-section {
+  padding: 80px 48px;
+  background: var(--bg2);
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 48px;
+  line-height: 1.25;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.mcard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  transition: all 0.3s;
+}
+
+.mcard:hover {
+  border-color: rgba(124,92,252,0.3);
+  transform: translateY(-3px);
+}
+
+.mcard-icon { font-size: 2rem; margin-bottom: 16px; }
+.mcard h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+.mcard p { font-size: 0.88rem; color: var(--text2); line-height: 1.6; }
+
+.values-section {
+  padding: 80px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.big-quote {
+  max-width: 700px;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--text);
+  border: none;
+  text-align: center;
+  background: none;
+  padding: 0;
+  border-left: none;
+  border-radius: 0;
+}
+
+.bq-author {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--accent2);
+  font-weight: 600;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialNet — Главная</title>
+  <link rel="stylesheet" href="shared.css" />
+  <link rel="stylesheet" href="Main.css" />
+</head>
+<body>
+
+  <div id="intro">
+    <div class="intro-logo">Social<span>Net</span></div>
+    <div class="intro-tagline">Загружаем твой мир...</div>
+    <div class="intro-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="app" id="app">
+
+    <!-- ══ SIDEBAR ══ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo">Social<span class="logo-dot">Net</span></span>
+      </div>
+
+      <div class="sidebar-profile">
+        <div class="profile-avatar-wrap">
+          <img src="https://i.pravatar.cc/72?img=11" class="avatar avatar-lg" id="sidebarAvatar" alt="">
+          <span class="online-dot" style="position:absolute;bottom:3px;right:3px;border:2px solid var(--bg2)"></span>
+        </div>
+        <div class="profile-info">
+          <div class="profile-name" id="sidebarName">Имя пользователя</div>
+          <div class="profile-status">
+            <span class="online-dot" style="width:6px;height:6px"></span>
+            <span style="font-size:0.78rem;color:var(--green)">Онлайн</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-page="feed">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Лента
+        </a>
+        <a href="#" class="nav-item" data-page="projects">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          Проекты
+          <span class="nav-badge">12</span>
+        </a>
+        <a href="#" class="nav-item" data-page="rooms">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Комнаты
+          <span class="nav-badge live-badge">5 live</span>
+        </a>
+        <a href="#" class="nav-item" data-page="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          Поиск людей
+        </a>
+        <a href="#" class="nav-item" data-page="chats">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          Сообщения
+          <span class="nav-badge">3</span>
+        </a>
+        <a href="#" class="nav-item" data-page="profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Профиль
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a href="#" class="nav-item" data-page="settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+          Настройки
+        </a>
+        <a href="Reg.html" class="nav-item logout-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Выйти
+        </a>
+      </div>
+    </aside>
+
+    <!-- ══ MAIN CONTENT ══ -->
+    <main class="main-content">
+
+      <!-- ── FEED PAGE ── -->
+      <div class="page" id="page-feed">
+        <div class="page-header">
+          <h2>Лента</h2>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-ghost btn-sm">По интересам</button>
+            <button class="btn btn-primary btn-sm">+ Создать пост</button>
+          </div>
+        </div>
+
+        <!-- Фильтры -->
+        <div class="feed-filters">
+          <button class="filter-btn active">Все</button>
+          <button class="filter-btn">💻 Код</button>
+          <button class="filter-btn">🎨 Дизайн</button>
+          <button class="filter-btn">🎵 Музыка</button>
+          <button class="filter-btn">🚀 Стартапы</button>
+          <button class="filter-btn">🎮 Игры</button>
+        </div>
+
+        <!-- Posts -->
+        <div class="posts">
+          <div class="post-card card fade-up">
+            <div class="post-header">
+              <img src="https://i.pravatar.cc/48?img=3" class="avatar avatar-md" alt="">
+              <div>
+                <div class="post-author">Артём Волков</div>
+                <div class="post-meta">
+                  <span class="tag">💻 Код</span>
+                  <span class="post-time">2 часа назад</span>
+                  <span class="compat-label">92% совместимость</span>
+                </div>
+              </div>
+              <button class="btn btn-outline btn-sm" style="margin-left:auto">+ Подружиться</button>
+            </div>
+            <p class="post-text">Запустил первую версию своего опенсорс-проекта — CLI-инструмент для автоматизации деплоя. Если кто занимается DevOps — буду рад обратной связи! 🚀</p>
+            <div class="post-tags">
+              <span class="tag">#opensource</span>
+              <span class="tag">#devops</span>
+              <span class="tag">#CLI</span>
+            </div>
+            <div class="post-actions">
+              <button class="action-btn" id="likeBtn1">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                <span>47</span>
+              </button>
+              <button class="action-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                <span>12</span>
+              </button>
+              <button class="action-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>Поделиться</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="post-card card fade-up">
+            <div class="post-header">
+              <img src="https://i.pravatar.cc/48?img=16" class="avatar avatar-md" alt="">
+              <div>
+                <div class="post-author">Диана Ким</div>
+                <div class="post-meta">
+                  <span class="tag">🎨 Дизайн</span>
+                  <span class="post-time">5 часов назад</span>
+                  <span class="compat-label">88% совместимость</span>
+                </div>
+              </div>
+              <button class="btn btn-outline btn-sm" style="margin-left:auto">+ Подружиться</button>
+            </div>
+            <p class="post-text">Сделала редизайн мобильного банка. Фокус на доступность и zero-distraction UX. Кому интересно — заходите в мой проект, там вся документация и Figma-файл 🎨</p>
+            <div class="post-tags">
+              <span class="tag">#UX</span>
+              <span class="tag">#figma</span>
+              <span class="tag">#мобайл</span>
+            </div>
+            <div class="post-actions">
+              <button class="action-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                <span>89</span>
+              </button>
+              <button class="action-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                <span>24</span>
+              </button>
+              <button class="action-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>Поделиться</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PROJECTS PAGE ── -->
+      <div class="page hidden" id="page-projects">
+        <div class="page-header">
+          <h2>Проекты</h2>
+          <button class="btn btn-primary btn-sm">+ Создать проект</button>
+        </div>
+
+        <div class="projects-intro">
+          <div class="pi-text">
+            <div class="section-label" style="margin-bottom:4px">НОВАЯ ФИШКА</div>
+            <h3>Находи соучастников, а не просто подписчиков</h3>
+            <p>Создавай проекты — музыка, код, стартап, арт. Система найдёт людей с нужными навыками.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card-full card fade-up">
+            <div class="pcf-header">
+              <div>
+                <div class="project-type-badge">🚀 Стартап</div>
+                <h3 class="pcf-title">Маркетплейс для фрилансеров</h3>
+              </div>
+              <div class="compat-chip-sm">87%</div>
+            </div>
+            <p class="pcf-desc">Строим платформу где заказчики и исполнители находят друг друга по навыкам, а не по рейтингу. MVP за 3 месяца.</p>
+            <div class="pcf-needs">
+              <span style="font-size:0.78rem;color:var(--text2);font-weight:500">Ищем:</span>
+              <span class="tag tag-green">iOS Dev</span>
+              <span class="tag tag-blue">Дизайнер</span>
+              <span class="tag">Backend</span>
+            </div>
+            <div class="pcf-footer">
+              <div class="pcf-team">
+                <img src="https://i.pravatar.cc/24?img=5" class="avatar" style="width:24px;height:24px" alt="">
+                <img src="https://i.pravatar.cc/24?img=7" class="avatar" style="width:24px;height:24px;margin-left:-6px" alt="">
+                <span style="font-size:0.78rem;color:var(--text2);margin-left:6px">2 участника</span>
+              </div>
+              <button class="btn btn-primary btn-sm">Присоединиться</button>
+            </div>
+          </div>
+
+          <div class="project-card-full card fade-up">
+            <div class="pcf-header">
+              <div>
+                <div class="project-type-badge">🎵 Музыка</div>
+                <h3 class="pcf-title">Электронный альбом в жанре dark ambient</h3>
+              </div>
+              <div class="compat-chip-sm">94%</div>
+            </div>
+            <p class="pcf-desc">Пишу инструментальный альбом. Нужен второй продюсер и художник для обложки. 6 треков уже готово.</p>
+            <div class="pcf-needs">
+              <span style="font-size:0.78rem;color:var(--text2);font-weight:500">Ищем:</span>
+              <span class="tag tag-blue">Продюсер</span>
+              <span class="tag">Иллюстратор</span>
+            </div>
+            <div class="pcf-footer">
+              <div class="pcf-team">
+                <img src="https://i.pravatar.cc/24?img=9" class="avatar" style="width:24px;height:24px" alt="">
+                <span style="font-size:0.78rem;color:var(--text2);margin-left:6px">1 участник</span>
+              </div>
+              <button class="btn btn-primary btn-sm">Присоединиться</button>
+            </div>
+          </div>
+
+          <div class="project-card-full card fade-up">
+            <div class="pcf-header">
+              <div>
+                <div class="project-type-badge">🎮 Инди-игра</div>
+                <h3 class="pcf-title">2D платформер в стиле pixel art</h3>
+              </div>
+              <div class="compat-chip-sm">79%</div>
+            </div>
+            <p class="pcf-desc">Unity-проект. Концепт готов, нужна помощь с геймплеем и пиксельной анимацией персонажей.</p>
+            <div class="pcf-needs">
+              <span style="font-size:0.78rem;color:var(--text2);font-weight:500">Ищем:</span>
+              <span class="tag tag-green">Unity Dev</span>
+              <span class="tag">Pixel Artist</span>
+            </div>
+            <div class="pcf-footer">
+              <div class="pcf-team">
+                <img src="https://i.pravatar.cc/24?img=2" class="avatar" style="width:24px;height:24px" alt="">
+                <img src="https://i.pravatar.cc/24?img=14" class="avatar" style="width:24px;height:24px;margin-left:-6px" alt="">
+                <img src="https://i.pravatar.cc/24?img=22" class="avatar" style="width:24px;height:24px;margin-left:-6px" alt="">
+                <span style="font-size:0.78rem;color:var(--text2);margin-left:6px">3 участника</span>
+              </div>
+              <button class="btn btn-primary btn-sm">Присоединиться</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── ROOMS PAGE ── -->
+      <div class="page hidden" id="page-rooms">
+        <div class="page-header">
+          <h2>Комнаты</h2>
+          <button class="btn btn-primary btn-sm">+ Создать комнату</button>
+        </div>
+
+        <div class="rooms-live-banner">
+          <span class="live-dot"></span>
+          <span>Сейчас онлайн 89 комнат · <strong>2,400+ человек</strong> общаются</span>
+        </div>
+
+        <div class="rooms-grid">
+          <div class="room-card-full card fade-up" id="room1">
+            <div class="rcf-top">
+              <div class="rcf-live"><span class="live-dot"></span> LIVE</div>
+              <span class="tag">💻 Код</span>
+            </div>
+            <h3 class="rcf-title">Code review в прямом эфире</h3>
+            <p class="rcf-desc">Разбираем реальные pull-реквесты. Приходи со своим кодом — дадим обратную связь.</p>
+            <div class="rcf-bottom">
+              <div class="rcf-avatars">
+                <img src="https://i.pravatar.cc/28?img=1" style="width:28px;height:28px" class="avatar" alt="">
+                <img src="https://i.pravatar.cc/28?img=4" style="width:28px;height:28px;margin-left:-8px" class="avatar" alt="">
+                <img src="https://i.pravatar.cc/28?img=6" style="width:28px;height:28px;margin-left:-8px" class="avatar" alt="">
+                <span class="rcf-count">+34 человека</span>
+              </div>
+              <button class="btn btn-primary btn-sm">Войти в комнату</button>
+            </div>
+          </div>
+
+          <div class="room-card-full card fade-up">
+            <div class="rcf-top">
+              <div class="rcf-live"><span class="live-dot"></span> LIVE</div>
+              <span class="tag">🎵 Музыка</span>
+            </div>
+            <h3 class="rcf-title">Плейлист вместе — голосуем треки</h3>
+            <p class="rcf-desc">Каждый предлагает трек, все голосуют. Строим коллективный плейлист в реальном времени.</p>
+            <div class="rcf-bottom">
+              <div class="rcf-avatars">
+                <img src="https://i.pravatar.cc/28?img=10" style="width:28px;height:28px" class="avatar" alt="">
+                <img src="https://i.pravatar.cc/28?img=12" style="width:28px;height:28px;margin-left:-8px" class="avatar" alt="">
+                <span class="rcf-count">+18 человек</span>
+              </div>
+              <button class="btn btn-primary btn-sm">Войти в комнату</button>
+            </div>
+          </div>
+
+          <div class="room-card-full card fade-up">
+            <div class="rcf-top">
+              <div class="rcf-live" style="color:var(--text2);"><span style="width:6px;height:6px;display:inline-block;border-radius:50%;background:var(--text2);"></span> СКОРО</div>
+              <span class="tag">🚀 Стартапы</span>
+            </div>
+            <h3 class="rcf-title">Питч своей идеи за 2 минуты</h3>
+            <p class="rcf-desc">Каждую среду в 19:00. Рассказываешь идею — получаешь обратную связь от 50+ предпринимателей.</p>
+            <div class="rcf-bottom">
+              <div class="rcf-avatars">
+                <span style="font-size:0.8rem;color:var(--text2)">Начало через 2 часа</span>
+              </div>
+              <button class="btn btn-outline btn-sm">Напомнить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── SEARCH PAGE ── -->
+      <div class="page hidden" id="page-search">
+        <div class="page-header">
+          <h2>Поиск людей</h2>
+        </div>
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="🔍 Имя или интерес..." class="search-big-input" />
+        </div>
+        <div class="search-filters">
+          <span class="section-label" style="margin-bottom:0">ФИЛЬТРЫ:</span>
+          <button class="filter-btn active" data-filter="all">Все</button>
+          <button class="filter-btn" data-filter="code">💻 Код</button>
+          <button class="filter-btn" data-filter="design">🎨 Дизайн</button>
+          <button class="filter-btn" data-filter="music">🎵 Музыка</button>
+          <button class="filter-btn" data-filter="startup">🚀 Стартапы</button>
+        </div>
+        <div class="users-grid" id="searchResults">
+          <!-- Карточки пользователей -->
+          <div class="user-card-big card fade-up">
+            <div class="ucb-top">
+              <img src="https://i.pravatar.cc/72?img=5" class="avatar avatar-lg" alt="">
+              <div class="compat-ring">94%</div>
+            </div>
+            <div class="ucb-name">Максим Орлов</div>
+            <div class="ucb-tags">
+              <span class="tag">💻 Код</span>
+              <span class="tag">🚀 Стартапы</span>
+              <span class="tag">🎮 Игры</span>
+            </div>
+            <div class="ucb-compat">
+              <div class="compat-bar"><div class="compat-fill" style="width:94%"></div></div>
+              <span class="compat-label">94% совместимость</span>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <button class="btn btn-primary btn-sm" style="flex:1;justify-content:center">Написать</button>
+              <button class="btn btn-outline btn-sm">+ Друг</button>
+            </div>
+          </div>
+
+          <div class="user-card-big card fade-up">
+            <div class="ucb-top">
+              <img src="https://i.pravatar.cc/72?img=20" class="avatar avatar-lg" alt="">
+              <div class="compat-ring">88%</div>
+            </div>
+            <div class="ucb-name">Алина Соколова</div>
+            <div class="ucb-tags">
+              <span class="tag">🎨 Дизайн</span>
+              <span class="tag">📸 Фото</span>
+              <span class="tag">✈️ Путешествия</span>
+            </div>
+            <div class="ucb-compat">
+              <div class="compat-bar"><div class="compat-fill" style="width:88%"></div></div>
+              <span class="compat-label">88% совместимость</span>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <button class="btn btn-primary btn-sm" style="flex:1;justify-content:center">Написать</button>
+              <button class="btn btn-outline btn-sm">+ Друг</button>
+            </div>
+          </div>
+
+          <div class="user-card-big card fade-up">
+            <div class="ucb-top">
+              <img src="https://i.pravatar.cc/72?img=32" class="avatar avatar-lg" alt="">
+              <div class="compat-ring">79%</div>
+            </div>
+            <div class="ucb-name">Иван Петров</div>
+            <div class="ucb-tags">
+              <span class="tag">🎵 Музыка</span>
+              <span class="tag">🎬 Видео</span>
+              <span class="tag">🎭 Театр</span>
+            </div>
+            <div class="ucb-compat">
+              <div class="compat-bar"><div class="compat-fill" style="width:79%"></div></div>
+              <span class="compat-label">79% совместимость</span>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <button class="btn btn-primary btn-sm" style="flex:1;justify-content:center">Написать</button>
+              <button class="btn btn-outline btn-sm">+ Друг</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CHATS PAGE ── -->
+      <div class="page hidden" id="page-chats">
+        <div class="chats-layout">
+          <div class="chats-list">
+            <div class="page-header" style="padding:20px 20px 12px">
+              <h2>Сообщения</h2>
+              <button class="btn btn-ghost btn-sm">+ Новый</button>
+            </div>
+            <div class="chat-items" id="chatItems">
+              <div class="chat-item active" data-user="Артём Волков" data-img="https://i.pravatar.cc/48?img=3">
+                <img src="https://i.pravatar.cc/48?img=3" class="avatar avatar-md" alt="">
+                <div class="ci-content">
+                  <div class="ci-name">Артём Волков</div>
+                  <div class="ci-last">Можешь посмотреть мой код?</div>
+                </div>
+                <div class="ci-meta">
+                  <span class="ci-time">12:40</span>
+                  <span class="ci-unread">2</span>
+                </div>
+              </div>
+              <div class="chat-item" data-user="Диана Ким" data-img="https://i.pravatar.cc/48?img=16">
+                <img src="https://i.pravatar.cc/48?img=16" class="avatar avatar-md" alt="">
+                <div class="ci-content">
+                  <div class="ci-name">Диана Ким</div>
+                  <div class="ci-last">Посмотри мой Figma-файл 🎨</div>
+                </div>
+                <div class="ci-meta">
+                  <span class="ci-time">11:05</span>
+                  <span class="ci-unread">1</span>
+                </div>
+              </div>
+              <div class="chat-item" data-user="Максим Орлов" data-img="https://i.pravatar.cc/48?img=5">
+                <img src="https://i.pravatar.cc/48?img=5" class="avatar avatar-md" alt="">
+                <div class="ci-content">
+                  <div class="ci-name">Максим Орлов</div>
+                  <div class="ci-last">Когда созвон?</div>
+                </div>
+                <div class="ci-meta">
+                  <span class="ci-time">вчера</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-window-new" id="chatWindow">
+            <div class="cw-header">
+              <img src="https://i.pravatar.cc/48?img=3" class="avatar avatar-md" id="cwAvatar" alt="">
+              <div>
+                <div class="cw-name" id="cwName">Артём Волков</div>
+                <div style="font-size:0.78rem;color:var(--green);display:flex;align-items:center;gap:4px">
+                  <span class="online-dot" style="width:6px;height:6px"></span> онлайн
+                </div>
+              </div>
+              <button class="btn btn-ghost btn-sm" style="margin-left:auto">Профиль</button>
+            </div>
+            <div class="cw-messages" id="cwMessages">
+              <div class="cw-msg other">
+                <img src="https://i.pravatar.cc/28?img=3" class="avatar" style="width:28px;height:28px" alt="">
+                <div class="cw-bubble">Можешь посмотреть мой код? Хочу фидбек по архитектуре</div>
+              </div>
+              <div class="cw-msg me">
+                <div class="cw-bubble">Конечно, скидывай ссылку на репо!</div>
+              </div>
+            </div>
+            <form class="cw-form" id="cwForm">
+              <input type="text" placeholder="Написать сообщение..." id="cwInput" />
+              <button type="submit" class="btn btn-primary" style="padding:10px 16px">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PROFILE PAGE ── -->
+      <div class="page hidden" id="page-profile">
+        <div class="page-header">
+          <h2>Мой профиль</h2>
+          <button class="btn btn-outline btn-sm" id="saveProfileBtn">Сохранить</button>
+        </div>
+        <div class="profile-layout">
+          <div class="profile-left">
+            <div class="card profile-card-main">
+              <label class="avatar-upload-btn">
+                <img src="https://i.pravatar.cc/120?img=11" class="avatar" style="width:100px;height:100px" id="profileAvatar" alt="">
+                <div class="avatar-overlay">📷</div>
+                <input type="file" id="avatarFile" hidden accept="image/*">
+              </label>
+              <div style="text-align:center;margin-top:12px">
+                <div style="font-size:1.1rem;font-weight:700" id="profileDisplayName">Имя пользователя</div>
+                <div style="color:var(--text2);font-size:0.85rem;margin-top:4px">Ташкент, Узбекистан</div>
+                <div class="profile-stats-row">
+                  <div class="ps-item"><span class="ps-num">24</span><span class="ps-label">друга</span></div>
+                  <div class="ps-item"><span class="ps-num">3</span><span class="ps-label">проекта</span></div>
+                  <div class="ps-item"><span class="ps-num">12</span><span class="ps-label">постов</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="profile-right">
+            <div class="card" style="padding:24px;display:flex;flex-direction:column;gap:16px">
+              <h3 style="font-size:1rem;font-weight:700">Редактировать профиль</h3>
+              <div class="input-group">
+                <label>Имя пользователя</label>
+                <input type="text" id="profileNameInput" placeholder="Твоё имя" />
+              </div>
+              <div class="input-group">
+                <label>О себе</label>
+                <textarea placeholder="Расскажи о себе..."></textarea>
+              </div>
+              <div class="input-group">
+                <label>Мои интересы</label>
+                <div class="interests-grid" style="margin-top:8px">
+                  <button type="button" class="interest-btn selected" data-interest="💻 Код">💻 Код</button>
+                  <button type="button" class="interest-btn selected" data-interest="🎨 Дизайн">🎨 Дизайн</button>
+                  <button type="button" class="interest-btn" data-interest="🎵 Музыка">🎵 Музыка</button>
+                  <button type="button" class="interest-btn selected" data-interest="🚀 Стартапы">🚀 Стартапы</button>
+                  <button type="button" class="interest-btn" data-interest="🎮 Игры">🎮 Игры</button>
+                  <button type="button" class="interest-btn" data-interest="📚 Книги">📚 Книги</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── SETTINGS PAGE ── -->
+      <div class="page hidden" id="page-settings">
+        <div class="page-header"><h2>Настройки</h2></div>
+        <div class="settings-layout">
+          <div class="card settings-card">
+            <h3 style="font-size:1rem;font-weight:700;margin-bottom:20px">Аккаунт</h3>
+            <div class="settings-item">
+              <div>
+                <div style="font-weight:500">Email</div>
+                <div style="font-size:0.82rem;color:var(--text2)"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e095938592a08598818d908c85ce838f8d">[email&#160;protected]</a></div>
+              </div>
+              <button class="btn btn-ghost btn-sm">Изменить</button>
+            </div>
+            <div class="settings-item">
+              <div>
+                <div style="font-weight:500">Пароль</div>
+                <div style="font-size:0.82rem;color:var(--text2)">Последнее изменение: никогда</div>
+              </div>
+              <button class="btn btn-ghost btn-sm">Изменить</button>
+            </div>
+            <div class="settings-item">
+              <div>
+                <div style="font-weight:500">Анонимный режим</div>
+                <div style="font-size:0.82rem;color:var(--text2)">Общаться как инкогнито</div>
+              </div>
+              <label class="toggle-switch">
+                <input type="checkbox" />
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="settings-item" style="border:none;padding-bottom:0">
+              <div>
+                <div style="font-weight:500;color:var(--red)">Выйти из аккаунта</div>
+              </div>
+              <button class="btn btn-danger btn-sm" onclick="window.location.href='Reg.html'">Выйти</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- ══ RIGHTBAR ══ -->
+    <aside class="rightbar">
+      <div class="rb-section">
+        <div class="rb-title">Единомышленники</div>
+        <div class="match-list">
+          <div class="match-mini">
+            <img src="https://i.pravatar.cc/40?img=8" class="avatar" style="width:40px;height:40px" alt="">
+            <div style="flex:1">
+              <div style="font-size:0.88rem;font-weight:600">Камила А.</div>
+              <div class="compat-bar" style="margin-top:4px"><div class="compat-fill" style="width:96%"></div></div>
+              <div style="font-size:0.72rem;color:var(--accent2);margin-top:2px">96% совместимость</div>
+            </div>
+            <button class="btn btn-ghost btn-sm">+</button>
+          </div>
+          <div class="match-mini">
+            <img src="https://i.pravatar.cc/40?img=15" class="avatar" style="width:40px;height:40px" alt="">
+            <div style="flex:1">
+              <div style="font-size:0.88rem;font-weight:600">Руслан М.</div>
+              <div class="compat-bar" style="margin-top:4px"><div class="compat-fill" style="width:91%"></div></div>
+              <div style="font-size:0.72rem;color:var(--accent2);margin-top:2px">91% совместимость</div>
+            </div>
+            <button class="btn btn-ghost btn-sm">+</button>
+          </div>
+          <div class="match-mini">
+            <img src="https://i.pravatar.cc/40?img=23" class="avatar" style="width:40px;height:40px" alt="">
+            <div style="flex:1">
+              <div style="font-size:0.88rem;font-weight:600">Зарина О.</div>
+              <div class="compat-bar" style="margin-top:4px"><div class="compat-fill" style="width:85%"></div></div>
+              <div style="font-size:0.72rem;color:var(--accent2);margin-top:2px">85% совместимость</div>
+            </div>
+            <button class="btn btn-ghost btn-sm">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="rb-section">
+        <div class="rb-title">Комнаты онлайн</div>
+        <div class="rooms-mini">
+          <div class="room-mini">
+            <span class="live-dot"></span>
+            <span class="rm-name">Code Review Live</span>
+            <span class="rm-count">37</span>
+          </div>
+          <div class="room-mini">
+            <span class="live-dot"></span>
+            <span class="rm-name">UI-тренды 2026</span>
+            <span class="rm-count">22</span>
+          </div>
+          <div class="room-mini">
+            <span class="live-dot"></span>
+            <span class="rm-name">Стартап питч</span>
+            <span class="rm-count">54</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rb-section">
+        <div class="rb-title">Активные проекты</div>
+        <div class="projects-mini">
+          <div class="project-mini">
+            <span>🚀</span>
+            <span class="pm-name">Маркетплейс для фрилансеров</span>
+          </div>
+          <div class="project-mini">
+            <span>🎵</span>
+            <span class="pm-name">Dark Ambient альбом</span>
+          </div>
+        </div>
+
+    </aside>
+  </div>
+
+  <!-- ══ MODAL: СОЗДАТЬ ПОСТ ══ -->
+  <div class="modal-overlay hidden" id="modalPost">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Создать пост</h3>
+        <button class="modal-close" data-modal="modalPost">✕</button>
+      </div>
+      <form id="formCreatePost">
+        <div class="input-group">
+          <label>Что у тебя нового?</label>
+          <textarea id="postText" placeholder="Расскажи что-то интересное..." rows="4" required></textarea>
+        </div>
+        <div class="input-group">
+          <label>Теги (через запятую)</label>
+          <input type="text" id="postTags" placeholder="#код, #дизайн, #идея" />
+        </div>
+        <div class="input-group">
+          <label>Категория</label>
+          <select id="postCategory">
+            <option>💻 Код</option>
+            <option>🎨 Дизайн</option>
+            <option>🎵 Музыка</option>
+            <option>🚀 Стартапы</option>
+            <option>🎮 Игры</option>
+          </select>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-modal="modalPost">Отмена</button>
+          <button type="submit" class="btn btn-primary">Опубликовать</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ MODAL: СОЗДАТЬ ПРОЕКТ ══ -->
+  <div class="modal-overlay hidden" id="modalProject">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Создать проект</h3>
+        <button class="modal-close" data-modal="modalProject">✕</button>
+      </div>
+      <form id="formCreateProject">
+        <div class="input-group">
+          <label>Название проекта</label>
+          <input type="text" id="projName" placeholder="Например: мобильное приложение для..." required />
+        </div>
+        <div class="input-group">
+          <label>Тип проекта</label>
+          <select id="projType">
+            <option>🚀 Стартап</option>
+            <option>🎵 Музыка</option>
+            <option>🎮 Инди-игра</option>
+            <option>💻 Open Source</option>
+            <option>🎨 Арт / Дизайн</option>
+            <option>🎬 Видео / Кино</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Описание</label>
+          <textarea id="projDesc" placeholder="Расскажи об идее..." rows="3" required></textarea>
+        </div>
+        <div class="input-group">
+          <label>Кого ищешь? (через запятую)</label>
+          <input type="text" id="projNeeds" placeholder="Дизайнер, Backend разработчик" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-modal="modalProject">Отмена</button>
+          <button type="submit" class="btn btn-primary">Создать проект</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ MODAL: СОЗДАТЬ КОМНАТУ ══ -->
+  <div class="modal-overlay hidden" id="modalRoom">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Создать комнату</h3>
+        <button class="modal-close" data-modal="modalRoom">✕</button>
+      </div>
+      <form id="formCreateRoom">
+        <div class="input-group">
+          <label>Название комнаты</label>
+          <input type="text" id="roomName" placeholder="Например: разбираем UI-тренды 2026" required />
+        </div>
+        <div class="input-group">
+          <label>Тема</label>
+          <select id="roomTopic">
+            <option>💻 Код</option>
+            <option>🎨 Дизайн</option>
+            <option>🎵 Музыка</option>
+            <option>🚀 Стартапы</option>
+            <option>🎮 Игры</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>О чём комната?</label>
+          <textarea id="roomDesc" placeholder="Кратко опиши что будете обсуждать..." rows="2"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-modal="modalRoom">Отмена</button>
+          <button type="submit" class="btn btn-primary">🔴 Открыть комнату</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ MODAL: ПРИСОЕДИНИТЬСЯ ══ -->
+  <div class="modal-overlay hidden" id="modalJoin">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="joinProjectTitle">Присоединиться к проекту</h3>
+        <button class="modal-close" data-modal="modalJoin">✕</button>
+      </div>
+      <form id="formJoin">
+        <div class="input-group">
+          <label>Твоя роль / навыки</label>
+          <input type="text" id="joinRole" placeholder="Например: Frontend React, 2 года опыта" required />
+        </div>
+        <div class="input-group">
+          <label>Сообщение автору</label>
+          <textarea id="joinMessage" placeholder="Привет! Мне интересен твой проект потому что..." rows="3"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-modal="modalJoin">Отмена</button>
+          <button type="submit" class="btn btn-primary">Отправить заявку</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ MODAL: КОМНАТА (чат) ══ -->
+  <div class="modal-overlay hidden" id="modalRoomChat">
+    <div class="modal-box modal-box-wide">
+      <div class="modal-header">
+        <div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <span class="live-dot"></span>
+            <h3 id="roomChatTitle">Code Review Live</h3>
+          </div>
+          <div style="font-size:0.78rem;color:var(--text2);margin-top:2px" id="roomChatCount">37 участников</div>
+        </div>
+        <button class="modal-close" data-modal="modalRoomChat">✕</button>
+      </div>
+      <div class="room-chat-body">
+        <div class="room-messages" id="roomMessages">
+          <div class="cw-msg other" style="margin-bottom:10px">
+            <img src="https://i.pravatar.cc/28?img=4" class="avatar" style="width:28px;height:28px" alt="">
+            <div>
+              <div style="font-size:0.72rem;color:var(--accent2);margin-bottom:3px">Артём</div>
+              <div class="cw-bubble">Всем привет! Начинаем разбор 🔥</div>
+            </div>
+          </div>
+          <div class="cw-msg other" style="margin-bottom:10px">
+            <img src="https://i.pravatar.cc/28?img=16" class="avatar" style="width:28px;height:28px" alt="">
+            <div>
+              <div style="font-size:0.72rem;color:var(--accent2);margin-bottom:3px">Диана</div>
+              <div class="cw-bubble">Отлично, смотрю структуру</div>
+            </div>
+          </div>
+        </div>
+        <form class="cw-form" id="roomChatForm" style="padding:12px 16px;border-top:1px solid var(--border)">
+          <input type="text" id="roomChatInput" placeholder="Написать в комнату..." />
+          <button type="submit" class="btn btn-primary" style="padding:10px 16px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="shared.js"></script>
+  <script src="api.js"></script>
+  <script src="Main.js"></script>
+</body>
+</html>
